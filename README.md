@@ -18,7 +18,7 @@
 ---
 
 ### 🧑‍💻 Giới thiệu về mình
-- 🎓 Sinh viên năm 3 **Kỹ thuật Phần mềm** tại **Đại học Giao thông Vận tải (UTC2)**.
+- 🎓 Sinh viên năm 4 **Kỹ thuật Phần mềm** tại **Đại học Giao thông Vận tải (UTC2)**.
 - 🚀 Đam mê nghiên cứu các bài toán **hiệu năng cao (High Performance)** và **Kiến trúc hệ thống (System Design)**.
 - 🛠️ Hiện đang tập trung vào tối ưu hóa luồng dữ liệu Media và các hệ thống học tập quy mô doanh nghiệp.
 
